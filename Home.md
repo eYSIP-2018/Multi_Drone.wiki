@@ -1,6 +1,6 @@
 # **Welcome to the Multi_Drone wiki!**
 **Mentors**:Vikrant Fernandes ,Simranjeet Bhangu
-**Interns**:Sunil Kumar ,Shruti Joshi
+# **Interns**:Sunil Kumar ,Shruti Joshi
 # **Abstract**:
 This repository contains necessary files for controlling more than one drone connected in the same network. The drones  can also be made to perform coordinated motion where each drone follows a leader in the network .Several coordinated tasks have been presented and the results are verified by simulations on Gazebo, where certain amount of communication delay between the drones is also considered.
 Pluto drones are mounted with esp8266 Wi-Fi module for communication.It is set to AT MODE 3.
