@@ -8,5 +8,5 @@ multiple drone network acts as a client. The
 ESP8266, mounted on each drone can operate in three different modes: \
 Wi-Fi station\
 Wi-Fi access point\
-Station and AP both.\ 
+Station and AP both\
 Multiple nodes to communicate, localise and control the drones. For each drone in the network, a unique topic is defined. Drone commands are published on this topic while each drone subscribes to it and sets its parameters accordingly. For localization, whycon markers are mounted on each drone.
