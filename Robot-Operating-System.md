@@ -1,0 +1,1 @@
+The control commands to the drones are by running multiple scripts together in ROS. 
